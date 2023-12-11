@@ -1,0 +1,1 @@
+AJAX Promise 함수 사용
